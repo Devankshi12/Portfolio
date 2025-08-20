@@ -114,7 +114,7 @@ function App() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="order-2 md:order-1">
               <img
-                src="public\myphoto2.jpg"
+                src="/myphoto2.jpg"
                 alt="Devankshi Ikhar"
                 className="rounded-lg shadow-2xl w-full max-w-md mx-auto"
               />
